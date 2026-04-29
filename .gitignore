@@ -1,0 +1,70 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# ---- Environment ----
+.env
+.env.*
+*.env
+venv/
+venv*/
+env/
+env*/
+.venv/
+.venv*/
+
+# ---- Django ----
+*.log
+*.pot
+*.pyc
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+static/
+assets/
+
+# Django local settings (if you use split settings)
+local_settings.py
+
+# ---- DRF ----
+# Nothing DRF-specific is usually needed; DRF is pure Python.
+# But ignore browsable API cache/temp if used.
+*.cache
+
+# ---- IDE & Editors ----
+# VSCode
+.vscode/
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+
+# ---- Testing ----
+.coverage
+htmlcov/
+coverage.xml
+pytest_cache/
+.tox/
+.mypy_cache/
+.pytest_cache/
+
+# ---- Docker ----
+docker-media/
+docker-static/
+*.pid
+
+# ---- Misc ----
+*.sqlite3
